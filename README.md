@@ -2,7 +2,7 @@
 - 👀 I’m interested in AI, ML, and Web Development.
 - 🏭 I have been working in the industry as a Python Engineer.
 - 🌱 I’m currently learning Node.js and React.js
-<!--- 📫 How to reach me: goharyounas@gmail.com-->
+- 📫 How to reach me: goharyounas@gmail.com
 
 
 <h2>About my github</h2>
